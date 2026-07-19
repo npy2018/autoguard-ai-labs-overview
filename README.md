@@ -44,7 +44,6 @@ E2E Divergence
 - [核心方法选择依据](METHOD_SELECTION.md)
 - [五个项目集成方式](INTEGRATION.md)
 - [测试结果](TEST_RESULTS.md)
-- [GitHub 发布指南](PUBLISHING.md)
 
 ## 仓库定位
 
