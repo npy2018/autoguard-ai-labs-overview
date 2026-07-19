@@ -26,10 +26,9 @@ AutoGuard AI Labs 将原本“大而全”的异常诊断方案拆分为五个�
   <img
     src="docs/assets/autoguard-ai-labs-architecture.png"
     alt="AutoGuard AI Labs overall architecture"
-    width="900"
+    width="780"
   />
 </p>
-
 AutoGuard AI Labs 由五个独立项目组成，并通过统一的事件包、证据 URI、漂移告警、根因假设和反事实实验结果串联为完整闭环。每个项目都可以独立运行和评审，也可以按图中的数据流组合使用。
 
 ## 文档导航
