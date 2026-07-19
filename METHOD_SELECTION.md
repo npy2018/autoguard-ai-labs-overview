@@ -1,33 +1,33 @@
-# Core method selection
+# 核心方法选型
 
-The original all-in-one architecture was split into independent repositories so each engineering claim can be tested separately.
+原有的一体化架构被拆分为多个独立仓库，以便分别验证每一项工程结论。
 
-## 1. Edge evidence capture
+## 1. 边缘端证据捕获
 
-**Method:** deterministic safety triggers + tiny linear autoencoder + ring buffer.
+**方法：** 确定性安全触发器 + 微型线性自编码器 + 环形缓冲区。
 
-**Reason:** the edge should preserve high-value evidence under tight compute budgets instead of attempting full cloud-grade OOD and root-cause analysis.
+**原因：** 在算力预算有限的边缘端，应优先保存高价值证据，而不是尝试执行完整的云端级分布外（OOD）检测和根因分析。
 
-## 2. Fleet behavior drift
+## 2. 车队行为漂移
 
-**Method:** contextual hierarchical fingerprints + Bayesian online changepoint detection + adaptive conformal p-values + optional Chronos backend.
+**方法：** 上下文分层指纹 + 贝叶斯在线变点检测 + 自适应保形 p 值 + 可选 Chronos 后端。
 
-**Reason:** OTA gray releases are affected by small samples, context imbalance, cold starts, and seasonal drift.
+**原因：** OTA 灰度发布会受到样本量小、上下文分布不均衡、冷启动和季节性漂移等因素影响。
 
-## 3. Grounded diagnostic agent
+## 3. 证据约束诊断智能体
 
-**Method:** bounded tool-use agent with typed API results and evidence URIs.
+**方法：** 受限工具调用智能体，配合类型化 API 结果和证据 URI。
 
-**Reason:** free-form multi-agent conversations can amplify hallucinations. Claims are accepted only when backed by resolvable log, replay, version, video, or historical-case evidence.
+**原因：** 自由形式的多智能体对话可能放大幻觉。只有当结论得到可解析的日志、回放、版本、视频或历史案例证据支持时，才会被接受。
 
-## 4. Counterfactual replay
+## 4. 反事实回放
 
-**Method:** Bayesian experiment selection + parameter/module/object/environment intervention grades.
+**方法：** 贝叶斯实验选择 + 参数/模块/目标/环境分级干预。
 
-**Reason:** parameter and module interventions are more credible than pixel-level generated environments. Unsupported environment hypotheses produce a directed field-test task rather than a false causal conclusion.
+**原因：** 参数和模块级干预比像素级生成环境更可信。对于缺乏证据支持的环境假设，系统会生成定向实车测试任务，而不是给出错误的因果结论。
 
-## 5. End-to-end divergence
+## 5. 端到端差异分析
 
-**Method:** trajectory distribution comparison + MC Dropout + latent CKA + Integrated Gradients.
+**方法：** 轨迹分布比较 + MC Dropout + 潜在表示 CKA + Integrated Gradients。
 
-**Reason:** end-to-end driving stacks do not expose stable perception/prediction/planning boundaries. The output should identify influential inputs and representation drift without inventing nonexistent module faults.
+**原因：** 端到端驾驶技术栈通常不具备稳定的感知、预测和规划模块边界。系统输出应识别关键输入和表示漂移，而不是虚构并不存在的模块级故障。

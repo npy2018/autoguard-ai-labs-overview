@@ -1,13 +1,13 @@
-# Validation results
+# 验证结果
 
-Executed in Python 3.11 compatible environment:
+在兼容 Python 3.11 的环境中执行：
 
-| Repository | Ruff | Pytest |
+| 仓库 | Ruff | Pytest |
 |---|---:|---:|
-| autoguard-edge-capture | passed | 2 passed |
-| autoguard-fleet-drift | passed | 2 passed |
-| autoguard-grounded-diagnosis | passed | 2 passed |
-| autoguard-counterfactual-lab | passed | 2 passed |
-| autoguard-e2e-divergence | passed | 1 passed |
+| autoguard-edge-capture | 通过 | 2 项通过 |
+| autoguard-fleet-drift | 通过 | 2 项通过 |
+| autoguard-grounded-diagnosis | 通过 | 2 项通过 |
+| autoguard-counterfactual-lab | 通过 | 2 项通过 |
+| autoguard-e2e-divergence | 通过 | 1 项通过 |
 
-Total: **9 tests passed**.
+合计：**9 项测试通过**。

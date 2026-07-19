@@ -1,25 +1,25 @@
-# Integration path
+# 集成链路
 
-The repositories are independent, but their contracts are compatible:
+各仓库彼此独立，但接口契约相互兼容：
 
 ```text
-edge-capture EventPacket
+edge-capture EventPacket（事件包）
         ↓
-fleet-drift context assessment
+fleet-drift 上下文评估
         ↓
-grounded-diagnosis evidence-backed hypothesis
+grounded-diagnosis 基于证据的假设
         ↓
-counterfactual-lab experiment result
+counterfactual-lab 实验结果
         ↓
-release gate / regression workflow
+发布门禁 / 回归工作流
 ```
 
-For end-to-end driving stacks, `autoguard-e2e-divergence` contributes high-impact input regions, trajectory distribution drift, and latent representation drift as additional evidence to `autoguard-grounded-diagnosis`.
+对于端到端驾驶技术栈，`autoguard-e2e-divergence` 可提供高影响输入区域、轨迹分布漂移和潜在表示漂移，并将其作为补充证据交给 `autoguard-grounded-diagnosis`。
 
-## Recommended competition demo
+## 推荐的比赛演示流程
 
-1. Edge Capture emits a hard-brake event packet.
-2. Fleet Drift shows the new OTA cohort changed under matched rain/urban context.
-3. Grounded Diagnosis queries logs, version changes, and paired replay evidence.
-4. Counterfactual Lab chooses a parameter rollback experiment and updates the root-cause posterior.
-5. E2E Divergence is shown as the alternate path for end-to-end models without module boundaries.
+1. Edge Capture 生成一个急刹车事件包。
+2. Fleet Drift 展示在匹配的雨天/城区上下文中，新 OTA 车队分组的行为已经发生变化。
+3. Grounded Diagnosis 查询日志、版本变更和配对回放证据。
+4. Counterfactual Lab 选择参数回滚实验，并更新根因后验概率。
+5. 对于没有明确模块边界的端到端模型，使用 E2E Divergence 展示另一条分析路径。
