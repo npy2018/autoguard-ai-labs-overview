@@ -20,24 +20,17 @@ AutoGuard AI Labs 将原本“大而全”的异常诊断方案拆分为五个�
 | AutoGuard Counterfactual Lab | 根因假设的可证伪验证 | 贝叶斯实验规划、信息增益、证据分级 | [查看仓库](https://github.com/npy2018/autoguard-counterfactual-lab) |
 | AutoGuard E2E Divergence | 端到端驾驶模型的新旧版本差异 | MC Dropout、CKA、Integrated Gradients | [查看仓库](https://github.com/npy2018/autoguard-e2e-divergence) |
 
-## 集成闭环
+## 总体架构
 
-```text
-Edge Capture
-车端捕获异常并冻结事件数据
-        ↓
-Fleet Drift
-识别特定版本和上下文中的车队漂移
-        ↓
-Grounded Diagnosis
-查询日志、版本差异和回放证据
-        ↓
-Counterfactual Lab
-选择实验并更新根因后验
-        ↓
-E2E Divergence
-分析端到端模型轨迹、表征和输入贡献差异
-```
+<p align="center">
+  <img
+    src="docs/assets/autoguard-ai-labs-architecture.png"
+    alt="AutoGuard AI Labs overall architecture"
+    width="900"
+  />
+</p>
+
+AutoGuard AI Labs 由五个独立项目组成，并通过统一的事件包、证据 URI、漂移告警、根因假设和反事实实验结果串联为完整闭环。每个项目都可以独立运行和评审，也可以按图中的数据流组合使用。
 
 ## 文档导航
 
